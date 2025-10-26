@@ -1,0 +1,14 @@
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\bin\Debug\net8.0\MakennOOP3.exe
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\bin\Debug\net8.0\MakennOOP3.deps.json
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\bin\Debug\net8.0\MakennOOP3.runtimeconfig.json
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\bin\Debug\net8.0\MakennOOP3.dll
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\bin\Debug\net8.0\MakennOOP3.pdb
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\obj\Debug\net8.0\MakennOOP3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\obj\Debug\net8.0\MakennOOP3.AssemblyInfoInputs.cache
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\obj\Debug\net8.0\MakennOOP3.AssemblyInfo.cs
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\obj\Debug\net8.0\MakennOOP3.csproj.CoreCompileInputs.cache
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\obj\Debug\net8.0\MakennOOP3.dll
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\obj\Debug\net8.0\refint\MakennOOP3.dll
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\obj\Debug\net8.0\MakennOOP3.pdb
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\obj\Debug\net8.0\MakennOOP3.genruntimeconfig.cache
+C:\Users\USER PC\Desktop\Makeen\MakennOOP3Solution\MakennOOP3\obj\Debug\net8.0\ref\MakennOOP3.dll
